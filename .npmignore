@@ -1,0 +1,35 @@
+# Test files and directories
+test-env/
+tests/
+*.test.js
+*.spec.js
+
+# Documentation
+docs/
+DOCKER.md
+EXAMPLES.md
+TESTING.md
+TEST_DOCKER.md
+CONTRIBUTING.md
+
+# Development files
+.git/
+.github/
+.vscode/
+.idea/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.project
+.settings
+.classpath

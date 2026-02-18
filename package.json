@@ -1,0 +1,65 @@
+{
+  "name": "clean-stack-cli",
+  "version": "1.0.0",
+  "description": "🧹 A powerful CLI tool to reclaim disk space by cleaning development artifacts - node_modules, build outputs, caches, Docker volumes, and more",
+  "type": "module",
+  "main": "src/cli.js",
+  "bin": {
+    "clean-stack-cli": "./bin/cleanstack.js"
+  },
+  "scripts": {
+    "start": "node bin/cleanstack.js",
+    "prepublishOnly": "node --version",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cli",
+    "cleanup",
+    "disk-space",
+    "node_modules",
+    "developer-tools",
+    "build-artifacts",
+    "cache",
+    "docker",
+    "docker-compose",
+    "devtools",
+    "storage",
+    "disk-usage",
+    "terminal",
+    "tui",
+    "interactive"
+  ],
+  "author": "CleanStack Contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/huantt/clean-stack.git"
+  },
+  "bugs": {
+    "url": "https://github.com/huantt/clean-stack/issues"
+  },
+  "homepage": "https://github.com/huantt/clean-stack#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "LICENSE",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "dependencies": {
+    "bytes": "^3.1.2",
+    "chalk": "^5.3.0",
+    "commander": "^12.0.0",
+    "fast-glob": "^3.3.2",
+    "fs-extra": "^11.2.0",
+    "ink": "^4.4.1",
+    "js-yaml": "^4.1.1",
+    "ora": "^8.0.1",
+    "p-map": "^7.0.1",
+    "pretty-bytes": "^6.1.1",
+    "react": "^18.2.0"
+  }
+}
